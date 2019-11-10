@@ -16,14 +16,9 @@
 
 4. VRM を ContentBrowser にドラッグ＆ドロップします。
 
-5. ContentBrowser を右クリック > Miscellaneous > VMC4UEBone Mapping を生成した後、Unity の Humanoid に対応するボーン名を入力します。
+5. [BoneMapExporter](https://github.com/HAL9HARUKU/BoneMapExporter) を使用しボーンマップを生成します。
 
-![001](https://user-images.githubusercontent.com/33665775/68530244-b29ffe80-02fe-11ea-965a-23d6836ad5e3.png)
 ![009](https://user-images.githubusercontent.com/33665775/68530374-96e92800-02ff-11ea-9c66-3055938a683f.PNG)
-
-※ボーンの確認には Unity と uniVRM を使います
-
-![002](https://user-images.githubusercontent.com/33665775/68530266-d6fbdb00-02fe-11ea-92c1-a0282b713828.png)
 
 6. 下記のような Animation Blueprint を作成します。
 
