@@ -16,13 +16,13 @@
 
 4. VRM を ContentBrowser にドラッグ＆ドロップします。
 
-5. [BoneMapExporter](https://github.com/HAL9HARUKU/BoneMapExporter) を使用しボーンマップを生成します。
+5. [VRMMapExporter](https://github.com/HAL9HARUKU/VRMMapExporter) を使用しボーンマップを生成します。
 
-![009](https://user-images.githubusercontent.com/33665775/68530374-96e92800-02ff-11ea-9c66-3055938a683f.PNG)
+![2019_1124_001](https://user-images.githubusercontent.com/33665775/69484563-77d4b500-0e2c-11ea-82ac-8a87006ee5b4.PNG)
 
 6. 下記のような Animation Blueprint を作成します。
 
-![003](https://user-images.githubusercontent.com/33665775/68530267-d95e3500-02fe-11ea-9c5e-28e770cf5b82.png)
+![2019_1124_002](https://user-images.githubusercontent.com/33665775/69484566-7dca9600-0e2c-11ea-8b6f-1bc4ce1f2c7a.PNG)
 
 変数に VMC4UEStreamingSkeletalMeshTransform を追加し Public にする
 
@@ -60,7 +60,3 @@ UE4 で使用したものと同じ VMC を使って VirtualMotionCapture を動�
 * ニコニ立体ちゃん (VRM)
 
 https://3d.nicovideo.jp/works/td32797
-
-* このキャラクター向けに作成した Bone Mapping ファイルはこちら
-
-[BM_AliciaSolid.zip](https://github.com/HAL9HARUKU/VMC4UE/files/3827395/BM_AliciaSolid.zip)
