@@ -4,13 +4,13 @@
 
 ※開発は UE4.21 で行っております。
 
-2. uproject と同じディレクトリの Plugins に「 VMC4UE 」「 VRM4U 」「 UE4-OSC 」プラグインをコピーします。
+2. uproject と同じディレクトリの Plugins に「 VMC4UE 」「 VRM4U 」「 ueOSC 」プラグインをコピーします。
 
 |プラグイン名|説明|
 ----|----
 | VMC4UE | このリポジトリ |
 | VRM4U | https://github.com/ruyo/VRM4U |
-| UE4-OSC | https://github.com/monsieurgustav/UE4-OSC |
+| ueOSC | https://github.com/HAL9HARUKU/ueOSC |
 
 3. UE4 のプロジェクトを起動します。
 
@@ -22,30 +22,15 @@
 
 6. 下記のような Animation Blueprint を作成します。
 
-![2019_1124_002](https://user-images.githubusercontent.com/33665775/69484566-7dca9600-0e2c-11ea-8b6f-1bc4ce1f2c7a.PNG)
+![001](https://user-images.githubusercontent.com/33665775/71102998-46dc6b80-21b1-11ea-9e30-ccfb8896bbe5.PNG)
 
-変数に VMC4UEStreamingSkeletalMeshTransform を追加し Public にする
-
-VMC の Transform(Modify) Bones ノードを追加し「 Bone Mapping 」と「 Streaming Skeletal Mesh Transform 」を設定する
+VMC の Modify VMC4UE Bones ノードと Modify VMC4UE Morph を追加し「 VRMMapping 」と「 Port 」を設定します。
 
 7. 下記のような Blueprint を作成します。
 
-![004](https://user-images.githubusercontent.com/33665775/68530268-d95e3500-02fe-11ea-9cbe-224e7bdc5dd0.png)
-![005](https://user-images.githubusercontent.com/33665775/68530269-d9f6cb80-02fe-11ea-8757-31fa387c80b3.png)
-![006](https://user-images.githubusercontent.com/33665775/68530270-d9f6cb80-02fe-11ea-96e7-51177e370f7d.png)
-
-Skeletal Mesh Component を追加し Skeletal Mesh の Anim Class に Animation Blueprint、Mesh にインポートした VRM を設定します。
-
-VMC の Create Object で VMC4UEStreamingSkeletalMeshTransform を作成し、Animation Blueprint に設定します。
-
-OscReceiver Component を追加し OnOscReceived イベントに VMC の On Received VMC をつなぎます。
+![002](https://user-images.githubusercontent.com/33665775/71103017-4f34a680-21b1-11ea-980e-fca37839e1b1.PNG)
 
 8. Blueprint をビューポートにドラッグ＆ドロップします。
-
-9. Edit > Project Settings の Plugins > OSC にある Receive > Receive From に VirtualMotionCapture で指定するポート番号を設定します。
-
-![007](https://user-images.githubusercontent.com/33665775/68530273-d9f6cb80-02fe-11ea-9135-0b5d5749047d.png)
-![008](https://user-images.githubusercontent.com/33665775/68530274-d9f6cb80-02fe-11ea-9a26-5fa307e409af.png)
 
 ### VirtualMotionCapture の使い方
 
