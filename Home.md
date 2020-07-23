@@ -34,7 +34,7 @@ VMC の Modify VMC4UE Bones ノードと Modify VMC4UE Morph を追加し「 VRM
 
 ### VirtualMotionCapture の使い方
 
-UE4 で使用したものと同じ VMC を使って VirtualMotionCapture を動かし、OSC モーション送信を有効にします。
+UE4 で使用したものと同じ VRM を使って VirtualMotionCapture を動かし、OSC モーション送信を有効にします。
 
 詳しくは VirtualMotionCapture(https://github.com/sh-akira/VirtualMotionCapture/)の Wiki を確認してください。
 
