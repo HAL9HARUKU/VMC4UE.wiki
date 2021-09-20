@@ -38,6 +38,12 @@ UE4 で使用したものと同じ VRM を使って VirtualMotionCapture を動�
 
 詳しくは VirtualMotionCapture(https://github.com/sh-akira/VirtualMotionCapture/)の Wiki を確認してください。
 
+# データを長時間受信できないソケットを再接続させる
+
+VMC4UE Content > Blueprints にある BP_RefreshConnection をレベルにドラッグ＆ドロップしてください。
+
+![VMC4UE_2021_0920](https://user-images.githubusercontent.com/33665775/133957234-1e6e09a7-2f43-4cae-8e21-8aa853585136.PNG)
+
 # その他
 
 モデルはこちらのものをお借りしています。
